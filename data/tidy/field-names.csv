@@ -1,0 +1,148 @@
+OldName,NewName
+total_routes,Num Bus Routes
+daily_route_frequency,Num Bus Trips
+DistanceToStreet,Dist To Street
+Median_Width,Median Width
+Number_of_Travel_Lanes,Travel Lanes
+Shoulder_Width_Left,Left Shoulder Width
+Shoulder_Width_Right,Right Shoulder Width
+Speed_Limit,Speed Limit1
+Regulation.Speed.Limit,Regulation Speed Limit
+Length,Length
+Intersecting.Street.Distance,Dist To Intersecting Street
+InteresectingLanes,Intersecting Lanes
+wheelchair_boarding,Wheelchair Boarding
+Marked.Bus.Sign.Present.,Marked Bus Sign Present
+Distance.From.Intersection..FT.,Dist To Intersection ft
+Distance.From.Signal..FT.,Dist To Signal ft
+Distance.from.crosswalk..FT.,Dist To Crosswalk ft
+Nearest.Intersection.Distance.Meters,Dist To Intersection Meters
+Nearest.Signal.Distance.Meters,Dist To Signal Meters
+Nearest.Intersection.Total.Crosswalks,Intersection Crosswalks
+Nearest.Intersection.Total.Crosswalk.Polygons,Intersection Crosswalk Polygons
+Nearest.Signal.Total.Crosswalk.Polygons,Signal Crosswalks
+Bus.Stop.Total.Crosswalk.Polygons,Bus Stop Crosswalks
+POP20,BG Population
+HOUSING20,BG Housing Units
+AREA_SQFT,BG Area Sqft
+fpop65ovp,Pct Female Over65
+mpop65ovp,Pct Male Over 65
+nhaa_p,Pct Non-Hisp Black
+nhna_p,Pct Non-Hisp AIAN
+nhpi_p,Pct Non-Hisp NHOPI
+nhoth_p,Pct Non-Hisp Other Race
+nhmlt_p,Pct Non-Hisp Multiracial
+english,English Speakers
+english_p,Pct English Speakers
+en_nw_p,Pct Limited English
+en_na_p,Pct No English
+span_p,Pct Spanish Speakers
+sp_nw_p,Pct Spanish Limited Eng
+sp_na_p,Pct Spanish No Eng
+euro_p,Pct Euro Speakers
+eu_nw_p,Pct Euro Limited Eng
+eu_na_p,Pct_Euro_No_Eng
+asian_p,Pct Asian Speakers
+as_nw_p,Pct Asian Limited Eng
+as_na_p,Pct Asian No Eng
+other_p,Pct Other Lang Speakers
+ot_nw_p,Pct Other Limited Eng
+ot_na_p,Pct Other No Eng
+mhi,Median HH Income
+lths_p,Pct Less Than HS
+hs_p,Pct HS Grad
+bapl_p,Pct Bachelors Plus
+pub_p,Pct Commute Transit
+bicycle_p,Pct Commute Bike
+walk_p,Pct Commute Walk
+pass_vmt,Daily VMT Pass Veh
+passvehage,Passenger Veh Age
+tot_vmt,Daily VMT All
+newveh_phh,New Vehicles per HH
+URBAN_AREA,Census Urbanized Area
+CONTROL,Access Control
+NUM_LANES,Num Lanes
+OPP_LANES,Num Lanes Opposing
+SURFACE_WD,Road Width ft
+SHLDR_RT_T,Primary Shoulder Type
+SHLDR_UL_T,Opposing Direction Shoulder Type
+MED_WIDTH,Median Width ft
+LT_SIDEWLK,Sidewalk Width Left ft
+RT_SIDEWLK,Sidewalk Width Right ft
+SPEED_LIM,Speed Limit2
+OP_DIR_SL,Opposing Direction Speed Limit
+T_EXC_TIME,Truck Excl Time
+TRUCK_RTE,Truck Restrict Route
+ROW_WIDTH,Right of way width
+LENGTH_FT,Segment Length ft
+bike_dist_ft,Dist To Bike Route ft
+Fac_Type,Bike Facility Type
+nearestgroc_dist_ft,Dist To Nearest Grocery ft
+nearestlibrary_dist_ft,Dist To Nearest Library ft
+library_within_2000ft,Count Library within 2000ft
+nearestschoolcoll_dist_ft,Dist To Nearest Schools ft
+PublicElementary_within_2000ft,Count All Schools 2000ft
+PublicMiddleSec_within_2000ft,Count MidHi Schools 2000ft
+PrivSchool_within_2000ft,Count Priv Schools within 2000ft
+Colleges_within_2000ft,Count Colleges within 2000ft
+grocSchoolLibrwithin_2000ft,Count Groc Schools Libr within 2000ft
+Average_Sidewalk_Width,Sidewalk Avg Width ft
+PopDensity,Pop Density
+AADT_new,AADT
+NUM_LANES_new,Num of Lanes
+SPEED_LIM_new,Speed Limit
+crash_rate_raw,Annual Crash Rate
+crash_rate_aadt,Annual Crash Rate by AADT
+Federal_Functional_Class_Local,FFC Local
+Federal_Functional_Class_Major.Collector,FFC Major Collector
+Federal_Functional_Class_Minor.Arterial,FFC Minor Arterial
+Federal_Functional_Class_Principal.Arterial...Other,FFC Principal Arterial
+Bus.Stop.Configuration_BusPullOff,Bus Stop Configuration BusPullOff
+Control.of.Nearest.Intersection_0,Intersection Control Unknown
+Control.of.Nearest.Intersection_Signal,Intersection Control Signal
+Control.of.Nearest.Intersection_Stop.Controlled,Intersection Control Stop
+Control.of.Nearest.Intersection_Uncontrolled,Intersection Control None
+Existing.Ped.Warning.Sign_None,Ped Sign None
+Existing.Ped.Warning.Sign_Pedestrian.Signal,Ped Sign Signal
+NearestInterectionGeo_Cross.Intersection..4.Legs.,Intersection Geo 4Way
+NearestInterectionGeo_Skewed.T.Intersection,Intersection Geo Skewed T
+NearestInterectionGeo_T.Intersection,Intersection Geo T
+Nearest.Intersection.Traffic.Control_0,Intersection Traffic Control Unknown
+Nearest.Intersection.Traffic.Control_Signalized..With.Ped.Signal.,Intersection Traffic Control Signal wPed
+Nearest.Intersection.Traffic.Control_Two.Way.Stop,Intersection Traffic Control TwoWayStop
+Nearest.Intersection.Traffic.Control_Uncontrolled,Intersection Traffic Control Uncontrolled
+ADMIN_TYPE_U.S..Highway,Highway
+RDTYPE_Major.road...arterials.and.collectors,Major Road
+RDTYPE_Multi.lane.Highway..not.limited.access,Principal Arterial Interstate
+RDTYPE_Other.numbered.route,Principal Arterial Other
+ROUTE_DIRE_NB,NB Route Direction
+ROUTE_DIRE_SB,SB Route Direction
+ROUTE_DIRE_WB,WB Route Direction
+F_CLASS_Local,FC Local Road
+F_CLASS_Principle.arterial,FC Principal Arterial
+F_CLASS_Rural.minor.arterial.or.urban.principle.arterial,FC Minor Arterial
+F_CLASS_Ubran.minor.arterial.or.rural.major.collector,FC Major Collector
+F_CLASS_Urban.collector.or.rural.minor.collector,FC Minor Collector
+URBAN_TYPE_Large.Urban.Cluster,Large Urban Cluster
+URBAN_TYPE_Large.Urbanized.Area,Large Urbanized Area
+URBAN_TYPE_Small.Urbanized.Area,Small Urbanized Area
+CURB_bothsides,Curb bothsides
+CURB_leftsideonly,Curb leftsideonly
+CURB_rightsideonly,Curb rightsideonly
+STRUCT_CND_0,Struct Condition Unknown
+STRUCT_CND_Deficient,Struct Condition Deficient
+STRUCT_CND_Fair,Struct Condition Fair
+STRUCT_CND_Good,Struct Condition Good
+cluster_1,Cluster 1
+cluster_2,Cluster 2
+cluster_3,Cluster 3
+cluster_4,Cluster 4
+cluster_5,Cluster 5
+cluster_6,Cluster 6
+cluster_7,Cluster 7
+cluster_8,Cluster 8
+cluster_9,Cluster 9
+cluster_10,Cluster 10
+cluster_11,Cluster 11
+cluster_12,Cluster 12
+cluster_13,Cluster 13
